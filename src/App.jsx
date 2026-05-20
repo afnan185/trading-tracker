@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import Button from './components/Button'
+import Statistics from './components/Statistics'
 
 function App() {
   const [profit, setProfit] = useState(0)
@@ -20,9 +22,10 @@ function App() {
   return (
     <div>
       <h1>Day Trading Tracker</h1>
-      <button onClick={handleProfit}>Profit</button>
-      <button onClick={handleLoss}>Loss</button>
-      <button onClick={handleBreakeven}>Breakeven</button>
+      <Button handleClick={handleProfit} text="Profit" />
+      <Button handleClick={handleLoss} text="Loss" />
+      <Button handleClick={handleBreakeven} text="Breakeven" />
+      <Statistics profit={profit} loss={loss} breakeven={breakeven} />
     </div>
   )
 }

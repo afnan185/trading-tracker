@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import './App.css'
 import Button from './components/Button'
 import Statistics from './components/Statistics'
 
